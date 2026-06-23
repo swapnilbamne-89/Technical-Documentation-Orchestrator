@@ -1,0 +1,36 @@
+{
+  "name": "techdoc-orchestrator",
+  "version": "1.0.0",
+  "description": "Closed-loop multi-agent AI documentation pipeline for industrial technical manuals (User/Operating/Maintenance Manuals). Researcher -> Editor (Gate 1) -> Technical Writer -> Editor (Gate 2) -> Publisher.",
+  "main": "orchestrator/generate_manual.js",
+  "scripts": {
+    "draft": "node agents/02-technical-writer/tw_coauthor.js",
+    "review:faco": "node agents/03-technical-editor/te_editor.js --gate faco",
+    "review:draft": "node agents/03-technical-editor/te_editor.js --gate draft",
+    "publish": "node agents/04-publisher/publish.js"
+  },
+  "keywords": [
+    "ai-agents",
+    "multi-agent-orchestration",
+    "technical-writing",
+    "documentation-automation",
+    "claude-skills",
+    "content-strategy",
+    "mstp",
+    "simplified-technical-english"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^9.7.1",
+    "mammoth": "^1.10.0",
+    "xlsx": "^0.18.5",
+    "epub-gen-memory": "^1.1.2",
+    "turndown": "^7.2.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "notes": {
+    "pdf-export": "Requires LibreOffice (soffice) installed and on PATH for DOCX-to-PDF conversion in agents/04-publisher/publish.js."
+  }
+}
