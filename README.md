@@ -179,7 +179,3 @@ This is a reference implementation of the agent contracts and automation logic. 
 - Extending the Researcher's source-reading to additional input types as needed (the current spec covers PDF, DOCX, XLSX/CSV, and Markdown)
 
 See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the full technical design, including every signal contract, every guardrail, and the complete escalation matrix.
-
----
-
-*Built as part of an AI Product Owner portfolio — demonstrating agent orchestration design, governance architecture, and end-to-end execution from specification to working, tested output.*
